@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "Logo for the Offline Light Bible App",
+      "imageUrl": "https://images.unsplash.com/photo-1538632275961-bd535ba56296?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Ym9vayUyMGxpZ2h0fGVufDB8fHx8MTc1OTA0OTA2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book light"
+    }
+  ]
 }
